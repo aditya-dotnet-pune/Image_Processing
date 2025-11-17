@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ImageProcessing", "ImageProcessing\ImageProcessing.csproj", "{A203F8A6-D50D-41BF-9C85-37A08D847127}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A203F8A6-D50D-41BF-9C85-37A08D847127}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A203F8A6-D50D-41BF-9C85-37A08D847127}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A203F8A6-D50D-41BF-9C85-37A08D847127}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A203F8A6-D50D-41BF-9C85-37A08D847127}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {0215686E-55F7-4FC8-BCC8-5EFA2397A77E}
+	EndGlobalSection
+EndGlobal
